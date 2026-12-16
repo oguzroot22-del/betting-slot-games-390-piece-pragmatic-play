@@ -30,6 +30,12 @@ Pragmatic (standart slot)	203
 Pragmatic + Jackpot + Slots	187
 Toplam	390
 
+
+
+t.me/pragmaticplaysoftware
+t.me/pragmaticplaysoftware
+t.me/pragmaticplaysoftware
+
 <img width="1917" height="980" alt="image" src="https://github.com/user-attachments/assets/f5ee716f-2f15-4629-8c4d-ea4a4f871008" />
 <img width="1917" height="965" alt="image" src="https://github.com/user-attachments/assets/7c2bab1c-9b40-4d1d-a087-8879b54deee7" />
 <img width="1443" height="772" alt="image" src="https://github.com/user-attachments/assets/c4e7c766-ce1d-4d70-a0ce-329dd8af6136" />
